@@ -1,0 +1,34 @@
+# ==========================================
+# COGNITIVE AI TRACKER - GITIGNORE
+# ==========================================
+
+# 1. Private User Data & Logs (CRITICAL SECURITY)
+# Block all files inside data, but KEEP the empty folder structures
+data/*
+!data/**/.gitkeep
+*.json
+
+# 2. Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 3. Virtual Environments & Secrets
+venv/
+.venv/
+env/
+.env
+
+# 4. OS Specific Hidden Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 5. IDE & Editor Folders
+.vscode/
+.idea/
+*.swp
+
+# 6. MediaPipe / OpenCV Temporary Files (if any)
+*.log
